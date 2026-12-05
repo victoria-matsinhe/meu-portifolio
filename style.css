@@ -1,0 +1,21 @@
+body{font-family:Georgia,"Times New Roman",serif;color:#222;background:#f7f5f0;margin:0;line-height:1.6}
+header{background:#1f3a5f;color:#fff;padding:20px;text-align:center}
+header h1{margin:0;font-size:32px;color:#f2c94c}
+nav{background:#14263f;text-align:center;padding:10px}
+nav a{color:#fff;text-decoration:none;margin:0 14px;font-family:Arial,sans-serif;font-size:16px}
+nav a:hover{color:#f2c94c;text-decoration:underline}
+main{max-width:800px;margin:20px auto;padding:0 16px}
+h2{color:#1f3a5f;font-size:26px;text-align:left}
+p{font-size:18px;text-align:justify}
+.centro{text-align:center}
+.destaque{color:#b8441f;font-weight:bold;font-family:Arial,sans-serif}
+img{max-width:100%;border-radius:50%}
+hr{border:0;border-top:2px solid #1f3a5f;margin:24px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-family:Arial,sans-serif;font-size:16px}
+th,td{border:2px solid #1f3a5f;padding:8px;text-align:center}
+th{background-color:#1f3a5f;color:#fff}
+tr:nth-child(even){background-color:#e6ecf5}
+form label{display:block;margin-top:10px;font-family:Arial,sans-serif}
+form input,form textarea{width:100%;padding:8px;box-sizing:border-box}
+form button{margin-top:12px;padding:10px 20px;background:#1f3a5f;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;padding:16px;font-size:14px;color:#555}
